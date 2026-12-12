@@ -44,3 +44,6 @@ bin/
 
 ### Raw assets (archives & sources) ###
 _raw_assets/
+
+.idea/
+*.iml
