@@ -1,0 +1,47 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'ma.estk'
+version = '1.0'
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    // 3.9.0-stable m-confirméa o stable; 3.10.0-beta3 kayn f Maven Central
+    jme = '3.9.0-stable'
+}
+
+dependencies {
+    implementation "org.jmonkeyengine:jme3-core:${jme}"
+    implementation "org.jmonkeyengine:jme3-desktop:${jme}"
+    implementation "org.jmonkeyengine:jme3-lwjgl3:${jme}"
+    implementation "org.jmonkeyengine:jme3-effects:${jme}"    // ombres, anti-aliasing
+    implementation "org.jmonkeyengine:jme3-plugins:${jme}"    // modèles glTF / .glb
+    implementation "org.jmonkeyengine:jme3-jogg:${jme}"       // musique .ogg
+
+    implementation 'com.simsilica:lemur:1.16.0'               // menus et HUD
+    implementation 'org.xerial:sqlite-jdbc:3.54.1.0'          // SQLite JDBC
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+sourceSets.main.resources.srcDirs += ['assets']
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = 'ma.estk.gridlock3d.Main'
+}
+
+test {
+    useJUnitPlatform()
+}

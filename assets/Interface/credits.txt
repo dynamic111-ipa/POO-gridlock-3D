@@ -1,0 +1,40 @@
+GRIDLOCK 3D — CRÉDITS DES ASSETS
+================================
+
+MUSIQUE (CC-BY 4.0)
+-------------------
+
+"Carefree" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+"Ascending the Vale" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+"Local Forecast - Elevator" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+
+MODÈLES 3D
+----------
+- Véhicules : "Retro Vehicles: 50 Cars, Vans and Utility Truck 3D Models"
+  par spajx123c (itch.io) — licence non précisée, usage pédagogique, modèles générés par IA.
+- Mobilier & signalisation urbaine : StreetPropsVol01–Starter Pack (Free)
+  par CloudyCreates (LICENSE.txt).
+- Nature (arbres, buissons, fleurs, rochers) : Stylized Nature Pack (Free)
+  (README.txt).
+- Bâtiments & routes : CityPackFree & road pack (licences non précisées dans les archives).
+
+
+TEXTURES & CIEL (CC0)
+---------------------
+- Pavés : PavingStones029 — ambientCG (CC0 1.0).
+- Ciel Jardin : Kloofendal 48d Partly Cloudy (Pure Sky) — Poly Haven (CC0 1.0).
+
+
+INTERFACE & SONS SYNTHÉTIQUES
+-----------------------------
+- Icônes, logo, étoiles et sons de secours générés pour le projet (CC0).
+- Effets sonores et ambiances brutes issus de _raw_assets/sons/.
